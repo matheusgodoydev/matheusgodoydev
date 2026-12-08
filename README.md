@@ -1,6 +1,6 @@
 # Oi, eu sou o Matheus 👋
 
-Sou estudante de Ciência da Computação (7/8) e trabalho como **Desenvolvedor Full Stack Treinee** na **Movere Software**.
+Sou estudante de Ciência da Computação (7/8) e trabalho como **Desenvolvedor Full Stack** na **Movere Software**.
 
 ---
 
